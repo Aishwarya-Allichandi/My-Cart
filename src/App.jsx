@@ -4,11 +4,12 @@ import "./App.css";
 // import { useEffect } from "react";
 import Register from "./pages/Register";
 import Products  from "./pages/Products";
-import Login from "./pages/login";
 import Header from "./Header";
+
 import About from "./pages/About";
 import Home from "./pages/Home";
 import{BrowserRouter,Routes,Route} from 'react-router-dom';
+import Login from "./pages/login";
 // jsx is javascript function which returns html code
 // use state is used to handle the state in react
 // use effect is used to handle side effects in react like api calls
